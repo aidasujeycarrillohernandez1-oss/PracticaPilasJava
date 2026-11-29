@@ -16,7 +16,6 @@ public class Nodo<T> {
     private Nodo<T> siguiente;
 
     /**
-     * Crea un nuevo nodo con el valor indicado y referencia siguiente nula.
      *
      * @param dato Elemento a almacenar en el nodo.
      */
@@ -26,7 +25,7 @@ public class Nodo<T> {
     }
 
     /**
-     * Obtiene el dato almacenado en el nodo.
+     * Dato almacenado en el nodo.
      *
      * @return Valor del nodo.
      */
